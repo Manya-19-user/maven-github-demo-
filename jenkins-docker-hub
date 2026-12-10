@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "manyagm19/jenkins-docker"
+        DOCKER_IMAGE = "manyagm19/jenkins-docker-hub"
         IMAGE_TAG = "build-${BUILD_NUMBER}"
     }
 
